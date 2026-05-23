@@ -1,0 +1,26 @@
+*{
+   font-family: 'Courier New', Courier, monospace;
+}
+
+table thead{
+    background-color: gray;
+     border-color: #f5f5f5;
+     font-size: 11px;
+     color: #f5f5f5;
+     text-transform: uppercase;
+}
+
+table tbody{
+    background-color: #efefef;
+    border-color: #f5f5f5;
+    font-weight: 100 !important;
+    font-size: 15px;
+}
+
+table tbody tr td{
+    padding: 3px 12px 3px 3px;  
+}
+
+table tbody tr td:nth-child(1), table tbody tr td:nth-child(2){
+    text-transform height: ;
+}
